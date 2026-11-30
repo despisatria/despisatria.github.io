@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <title>Portfolio | Desphi Satria Nurjaya</title>
-  <meta name="description" content="QA case study, test automation work, and earlier test documentation samples by Desphi Satria Nurjaya.">
+  <meta name="description" content="QA case studies, test automation work, and earlier test documentation samples by Desphi Satria Nurjaya.">
   <meta name="keywords" content="software quality assurance, QA engineer, test automation, Playwright, Maestro, API testing, performance testing, Postman, JMeter, QA lead, Indonesia">
   <link rel="canonical" href="https://despisatria.github.io/portfolio">
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Portfolio | Desphi Satria Nurjaya">
-  <meta property="og:description" content="QA case study, test automation work, and earlier test documentation samples by Desphi Satria Nurjaya.">
+  <meta property="og:description" content="QA case studies, test automation work, and earlier test documentation samples by Desphi Satria Nurjaya.">
   <meta property="og:image" content="https://despisatria.github.io/assets/img/og-card.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -41,7 +41,7 @@
 </header>
 <main id="main" class="board">
 <h1 class="page-title"><mark>Portfolio</mark></h1>
-<p class="page-lede">How I work, shown through a QA case study, recent test automation, and test samples from earlier projects. Company code stays private, so company work is shown through results and redacted samples. Older documents are in the <a href="https://drive.google.com/file/d/1DZ8hUoDxk39mnony1qar-9XTPzeLlc9P/view?usp=sharing" target="_blank" rel="noopener">portfolio PDF on Google Drive</a>.</p>
+<p class="page-lede">How I work, shown through two QA case studies, recent test automation, and test samples from earlier projects. Company code stays private, so company work is shown through results and redacted samples. Older documents are in the <a href="https://drive.google.com/file/d/1DZ8hUoDxk39mnony1qar-9XTPzeLlc9P/view?usp=sharing" target="_blank" rel="noopener">portfolio PDF on Google Drive</a>.</p>
 
 <section class="frame-wrap wrap-case" id="case-study" aria-labelledby="case-study-title">
   <p class="frame-label">Case study</p>
@@ -68,6 +68,100 @@
     </div>
     <div class="case-next">
       <h3>What I’d improve next</h3><p>Back every explanation of a metric drop with data, add owners and targets to each action item, define explicit release go/no-go criteria and hotfix severity levels, and keep refining metric thresholds based on real usage.</p>
+    </div>
+  </article>
+</section>
+
+<section class="frame-wrap wrap-case" id="qa-skills" aria-labelledby="qa-skills-title">
+  <div class="case-label-row">
+    <p class="frame-label">Case study</p>
+    <p class="note case-link" aria-hidden="true">the standard above, made runnable</p>
+  </div>
+  <article class="frame case">
+    <h2 id="qa-skills-title">Turning the QA Standard into AI Agent Skills</h2>
+    <p class="meta">Mengantar · Claude Code plugin · used by every squad and role</p>
+    <div class="case-cols">
+      <div>
+        <h3>The problem</h3><p>The QA standard gave every squad one format, but following it was still slow, manual work. Writing a task's test cases from the PRD, running them, capturing evidence, filing feedback tickets, and preparing a release could take a few days. The format also lived mostly in QA's heads, so other roles had to wait for QA, even to check their own work.</p>
+        <h3>The goal</h3><p>Put the standard into tools anyone on the team can run, so every squad gets the same format and testing no longer waits on QA.</p>
+      </div>
+      <div>
+        <h3>What I did</h3><ul><li>Built four Claude Code skills and shipped them as one plugin in the company's shared skill marketplace.</li><li><strong>Create test case:</strong> sets up each cycle's testing report and writes test cases from the PRD, the Jira ticket, and the Figma final design, checked against the source code.</li><li><strong>Execute test case:</strong> runs test cases on web (Playwright), Android (adb and Maestro), WordPress, and the Public API, then writes the status, actual result, and an evidence image back to the report.</li><li><strong>Create feedback ticket:</strong> turns a failing case into a Jira feedback ticket with the evidence attached, logs it in the report, and handles the retest.</li><li><strong>Release prep:</strong> creates the release story, the checklists, and the sanity and smoke tests for each release.</li><li>Built the role rules into the skills: anyone can create and execute test cases, while feedback tickets, retests, and release prep stay with QA.</li></ul>
+      </div>
+      <div class="case-impact">
+        <h3>Results</h3>
+        <div class="impact">
+        <h4>What changed</h4>
+        <dl class="impact-stats"><div>
+          <dt>Test cases for one task</dt>
+          <dd class="impact-val"><s class="impact-was"><span class="sr-only">was </span>a few days</s><span class="sr-only">, now </span><span class="pen-word">a few hours<svg class="pen-ring" viewBox="0 0 200 100" preserveAspectRatio="none" aria-hidden="true"><path d="M41.1 24.2 L48.5 21.9 L56.5 19.8 L64.9 18.0 L73.7 16.6 L82.8 15.5 L92.1 14.6 L101.4 14.1 L110.7 14.0 L119.9 14.3 L128.9 15.0 L137.6 16.1 L145.9 17.6 L153.8 19.5 L161.2 21.7 L167.9 24.2 L173.9 27.0 L179.2 30.1 L183.5 33.3 L186.8 36.7 L189.1 40.1 L190.3 43.4 L190.6 46.6 L190.0 49.9 L188.5 53.4 L185.9 56.9 L182.2 60.5 L177.6 64.0 L172.0 67.4 L165.7 70.6 L158.7 73.6 L151.1 76.3 L143.0 78.7 L134.5 80.8 L125.7 82.6 L116.6 84.1 L107.2 85.3 L97.7 86.1 L88.2 86.5 L78.6 86.6 L69.1 86.2 L59.9 85.3 L51.0 84.0 L42.7 82.3 L34.9 80.1 L28.0 77.5 L21.8 74.7 L16.6 71.6 L12.4 68.2 L9.3 64.6 L7.1 60.9 L6.0 57.1 L5.8 53.1 L6.6 49.1 L8.4 45.0 L11.2 40.9 L14.9 36.9 L19.5 32.9 L25.0 29.1 L31.3 25.6 L38.4 22.2 L46.2 19.2 L54.7 16.5 L63.8 14.3 L73.2 12.4 L73.1 12.1 L63.7 13.9 L54.6 16.2 L46.1 18.7 L38.1 21.6 L30.9 24.7 L24.4 28.2 L18.7 31.9 L13.8 35.7 L9.8 39.8 L6.7 44.0 L4.6 48.4 L3.5 52.9 L3.5 57.4 L4.6 61.9 L6.8 66.3 L10.1 70.6 L14.5 74.5 L19.9 78.2 L26.2 81.5 L33.5 84.4 L41.5 86.8 L50.1 88.8 L59.3 90.3 L68.7 91.3 L78.4 92.0 L88.2 92.1 L98.1 91.9 L107.8 91.3 L117.4 90.2 L126.8 88.9 L135.9 87.2 L144.7 85.1 L153.1 82.7 L161.1 80.0 L168.6 76.9 L175.4 73.5 L181.5 69.8 L186.8 65.8 L191.2 61.4 L194.5 56.8 L196.6 51.9 L197.3 46.8 L196.7 41.7 L194.7 37.0 L191.5 32.6 L187.4 28.7 L182.3 25.1 L176.5 21.9 L169.9 19.1 L162.8 16.6 L155.1 14.5 L146.9 12.8 L138.3 11.4 L129.3 10.4 L120.1 9.8 L110.7 9.6 L101.2 9.8 L91.7 10.4 L82.3 11.4 L73.1 13.1 L64.3 15.2 L55.9 17.7 L48.1 20.6 L40.9 23.9 Z"/></svg></span></dd>
+          <dd class="impact-detail">Writing and running them, from the PRD to evidence in the report.</dd>
+        </div><div>
+          <dt>Squads and roles</dt>
+          <dd class="impact-val"><span class="impact-num">All</span></dd>
+          <dd class="impact-detail">QA and non-QA alike create and execute test cases.</dd>
+        </div></dl>
+        <p class="small">Time saved is an estimate from day-to-day use.</p>
+      </div>
+        <ul><li><strong>Testing beyond QA:</strong> product managers, designers, and engineers create and execute test cases themselves, in the same format QA uses.</li><li><strong>One format by default:</strong> test cases, evidence, and tickets look the same in every squad, because the skills write them.</li><li><strong>Shaped by its users:</strong> the design team asked for test cases to follow their Figma final design, and it became part of the create test case skill.</li></ul>
+      </div>
+    </div>
+    <div class="case-visuals">
+      <div class="case-visual">
+        <h3>How the skills fit together</h3>
+        <ol class="skill-flow">
+          <li class="skill-step skill-src">
+            <span class="skill-name">PRD, Jira ticket, Figma design</span>
+            <span class="skill-text">The task's sources.</span>
+          </li>
+          <li class="skill-step">
+            <span class="skill-name">Create test case</span>
+            <span class="skill-text">Test cases written into the cycle's testing report.</span>
+            <span class="skill-who">anyone</span>
+          </li>
+          <li class="skill-step">
+            <span class="skill-name">Execute test case</span>
+            <span class="skill-text">Status, actual result, and evidence written back.</span>
+            <span class="skill-who">anyone</span>
+          </li>
+          <li class="skill-step">
+            <span class="skill-name">Create feedback ticket</span>
+            <span class="skill-text">Only when a case fails, with the evidence attached. Retest included.</span>
+            <span class="skill-who skill-who-qa">QA only</span>
+          </li>
+          <li class="skill-step">
+            <span class="skill-name">Release prep</span>
+            <span class="skill-text">Release story, checklists, sanity and smoke tests.</span>
+            <span class="skill-who skill-who-qa">QA only</span>
+          </li>
+        </ol>
+      </div>
+      <div class="case-visual">
+        <h3>An evidence image, as the skill draws it</h3>
+        <div class="ev-board">
+          <figure class="ev" role="img" aria-label="Evidence for TC-07, Order total in the app matches the web: FAIL. Expected: The total in the app matches the web: Rp138.000. Actual: ① App Rp141.000, ② web Rp138.000. The app adds a Rp3.000 fee the web leaves out. Feedback ticket filed.">
+            <div class="ev-head" aria-hidden="true">
+              <div><p class="ev-title">TC-07 · Order total in the app matches the web</p><p class="ev-meta">dev · Android emulator and web dashboard · test account</p></div>
+              <span class="ev-badge">FAIL</span>
+            </div>
+            <div class="ev-panels" aria-hidden="true">
+              <div class="ev-panel">
+                <p class="ev-cap">1. App, checkout</p>
+                <div class="ev-screen"><p class="ev-row"><span>Subtotal</span><span>Rp120.000</span></p><p class="ev-row"><span>Shipping</span><span>Rp18.000</span></p><p class="ev-row ev-mark"><span>Total</span><span>Rp141.000</span><b class="ev-num">1</b></p></div>
+              </div>
+              <div class="ev-panel">
+                <p class="ev-cap">2. Web, order detail</p>
+                <div class="ev-screen"><p class="ev-row"><span>Subtotal</span><span>Rp120.000</span></p><p class="ev-row"><span>Shipping</span><span>Rp18.000</span></p><p class="ev-row ev-mark"><span>Total</span><span>Rp138.000</span><b class="ev-num">2</b></p></div>
+              </div>
+            </div>
+            <dl class="ev-foot" aria-hidden="true"><div><dt>Expected</dt><dd>The total in the app matches the web: Rp138.000.</dd></div><div><dt>Actual</dt><dd>① App Rp141.000, ② web Rp138.000. The app adds a Rp3.000 fee the web leaves out. Feedback ticket filed.</dd></div></dl>
+          </figure>
+          <p class="note ev-note" aria-hidden="true">redrawn with dummy data</p>
+        </div>
+      </div>
+    </div>
+    <div class="case-next">
+      <h3>What I’d improve next</h3><p>Measure the time saved from real runs instead of estimates, and move the Public API regression and issue reproduction skills into the plugin once their test data lives in a shared repository.</p>
     </div>
   </article>
 </section>

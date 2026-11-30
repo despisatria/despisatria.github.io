@@ -139,6 +139,74 @@ const caseStudy = frame('Case study', 'case-study', `
     </div>
   </article>`, 'wrap-case', true);
 
+// The second case study builds on the first: the same standard, turned into skills anyone can run.
+// It reuses the case layout, swaps the quarterly figures for impact cells, and adds two redrawn visuals:
+// the skills as a flow (who may run each one) and an evidence image with dummy data.
+const sc = cv.skillsCase;
+const skillFlow = (f) => `<div class="case-visual">
+        <h3>${escape(f.title)}</h3>
+        <ol class="skill-flow">${f.steps.map((s) => `
+          <li class="skill-step${s.source ? ' skill-src' : ''}">
+            <span class="skill-name">${escape(s.title)}</span>
+            <span class="skill-text">${escape(s.text)}</span>${s.who ? `
+            <span class="skill-who${s.who === 'QA' ? ' skill-who-qa' : ''}">${s.who === 'QA' ? 'QA only' : escape(s.who)}</span>` : ''}
+          </li>`).join('')}
+        </ol>
+      </div>`;
+const evidenceCard = (e) => `<div class="case-visual">
+        <h3>${escape(e.title)}</h3>
+        <div class="ev-board">
+          <figure class="ev" role="img" aria-label="${escape(`Evidence for ${e.id}, ${e.name}: ${e.status}. Expected: ${e.expected} Actual: ${e.actual}`)}">
+            <div class="ev-head" aria-hidden="true">
+              <div><p class="ev-title">${escape(e.id)} · ${escape(e.name)}</p><p class="ev-meta">${escape(e.meta)}</p></div>
+              <span class="ev-badge">${escape(e.status)}</span>
+            </div>
+            <div class="ev-panels" aria-hidden="true">${e.panels.map((p) => `
+              <div class="ev-panel">
+                <p class="ev-cap">${escape(p.caption)}</p>
+                <div class="ev-screen">${p.rows.map(([k, v, mark]) => `<p class="ev-row${mark ? ' ev-mark' : ''}"><span>${escape(k)}</span><span>${escape(v)}</span>${mark ? `<b class="ev-num">${mark}</b>` : ''}</p>`).join('')}</div>
+              </div>`).join('')}
+            </div>
+            <dl class="ev-foot" aria-hidden="true"><div><dt>Expected</dt><dd>${escape(e.expected)}</dd></div><div><dt>Actual</dt><dd>${escape(e.actual)}</dd></div></dl>
+          </figure>
+          <p class="note ev-note" aria-hidden="true">${escape(e.note)}</p>
+        </div>
+      </div>`;
+// A function, because it uses impact(), which is defined further down.
+// Its caption row carries a scribbled note that ties it back to the first case study.
+const skillsCase = () => `
+<section class="frame-wrap wrap-case" id="qa-skills" aria-labelledby="qa-skills-title">
+  <div class="case-label-row">
+    <p class="frame-label">Case study</p>
+    <p class="note case-link" aria-hidden="true">${escape(sc.link)}</p>
+  </div>
+  <article class="frame case">
+    <h2 id="qa-skills-title">${escape(sc.title)}</h2>
+    <p class="meta">${escape(sc.meta)}</p>
+    <div class="case-cols">
+      <div>
+        <h3>The problem</h3>${paragraphs(sc.problem)}
+        <h3>The goal</h3>${paragraphs(sc.goal)}
+      </div>
+      <div>
+        <h3>What I did</h3>${list(sc.actions)}
+      </div>
+      <div class="case-impact">
+        <h3>Results</h3>
+        ${impact(sc.impact)}
+        ${list(sc.results)}
+      </div>
+    </div>
+    <div class="case-visuals">
+      ${skillFlow(sc.flow)}
+      ${evidenceCard(sc.evidence)}
+    </div>
+    <div class="case-next">
+      <h3>What I’d improve next</h3>${paragraphs(sc.next)}
+    </div>
+  </article>
+</section>`;
+
 // A teammate's note sits next to the claim it backs up; the rest live on the testimonials page.
 // The quoted words must appear in the full recommendation (ellipses aside), or the build stops.
 const quoteNote = (q, cls) => {
@@ -168,7 +236,7 @@ const howIWork = frame(hw.title, 'how-i-work', `
         <p class="note note-flow"><svg class="flow-arrow" viewBox="0 0 100 64" aria-hidden="true"><path d="M97 8 C70 2, 46 8, 34 24 C26 35, 22 46, 20 60"/><path d="M10 47 L20 61 L30 49"/></svg>${escape(hw.note)}</p>      </div>
     </div>
     <ol class="flow">
-      ${hw.steps.map((s, i) => `<li class="frame flow-step${i < 2 ? ' flow-early' : ''}"><span class="flow-num">${String(i + 1).padStart(2, '0')}</span><h3>${escape(s.title)}</h3><p>${escape(s.text)}</p></li>`).join('')}
+      ${hw.steps.map((s, i) => `<li class="frame flow-step${i < 2 ? ' flow-early' : ''}"><span class="flow-num">${String(i + 1).padStart(2, '0')}</span><h3>${escape(s.title)}</h3><p>${escape(s.text)}</p>${s.skill ? `<a class="note flow-skill" href="portfolio#qa-skills">${escape(s.skill)}</a>` : '<span class="flow-skill-gap"></span>'}<p class="flow-out"><span>Output</span> ${escape(s.output)}</p></li>`).join('')}
     </ol>
     <div class="flow-branch">
       <p class="note">${escape(hw.branch.note)}</p>
@@ -240,6 +308,7 @@ const caseTeaser = frame('Case study', 'case-study', `
       <div>
         <h3>The goal</h3>${paragraphs(cs.goal)}
         <p><a class="btn" href="portfolio#case-study">Read the full case study</a></p>
+        <p class="note case-teaser-next"><a href="portfolio#qa-skills">${escape(cv.skillsCase.teaser)}&nbsp;<span aria-hidden="true">→</span></a></p>
         ${featuredQuote}
       </div>
       <div>
@@ -627,10 +696,10 @@ const pages = [
   {
     slug: 'portfolio',
     title: `Portfolio | ${NAME}`,
-    description: 'QA case study, test automation work, and earlier test documentation samples by Desphi Satria Nurjaya.',
+    description: 'QA case studies, test automation work, and earlier test documentation samples by Desphi Satria Nurjaya.',
     heading: 'Portfolio',
     lede: cv.portfolioNote,
-    body: `${caseStudy}\n${work}\n${earlier}`,
+    body: `${caseStudy}\n${skillsCase()}\n${work}\n${earlier}`,
     extra: viewerDialog,
   },
   {
