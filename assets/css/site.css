@@ -156,15 +156,24 @@ h2.frame-label::after { content: ""; display: block; width: 48px; height: 8px; m
 .flow-arrow { position: absolute; right: calc(100% + 2px); top: 0.25em; width: 84px; height: 44px; overflow: visible; fill: none; stroke: var(--pen); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
 .flow { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 28px; }
 .flow-step { position: relative; margin: 0; padding: 16px 14px 18px; }
+/* Each step ends with what it produces. The cards share the flow's rows (subgrid), so the outputs and the
+   pen notes start on the same line across a row of cards, whatever the length of the text above them. */
+.flow > .flow-step { display: grid; grid-row: span 5; grid-template-rows: subgrid; row-gap: 0; }
+.flow-step > p:not(.flow-out) { margin-bottom: 14px; }
+.flow-step .flow-out { padding-top: 10px; border-top: 1px dashed var(--line); color: var(--ink); font-weight: 600; }
+.flow-out span { display: block; font-size: 12px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
+/* Steps the AI skills now carry get a pen note that links to that case study. */
+.flow-skill { display: block; margin: 10px 0 14px; font-size: 19px; line-height: 1.1; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .flow-step:not(:last-child)::after { content: "→"; position: absolute; right: -23px; top: 14px; color: var(--pen); font: 600 24px/1 var(--hand); }
 .flow-early { box-shadow: inset 0 3px 0 var(--pen); }
 .flow-num { display: block; font: 600 22px/1 var(--hand); color: var(--pen); }
 .flow-step h3 { font-size: 15px; font-weight: 800; margin: 6px 0 6px; }
 .flow-step p { margin: 0; font-size: 14px; line-height: 1.5; color: var(--muted); }
 /* Hotfix is not a step in the sequence; it can interrupt any of them, so it hangs off the flow as a dashed branch. */
-.flow-branch { display: flex; align-items: center; gap: 16px; margin-top: 28px; }
-.flow-branch .note { flex: none; font-size: 22px; }
-.flow-hotfix { max-width: 560px; border: 1.5px dashed var(--pen); }
+.flow-branch { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px 28px; align-items: center; margin-top: 28px; }
+.flow-branch .note { font-size: 22px; text-align: right; }
+/* The branch lines up under steps 02 to 05, since it can interrupt any of them. */
+.flow-hotfix { grid-column: 2 / -1; border: 1.5px dashed var(--pen); }
 
 /* Case study: the focal frame. */
 .wrap-case .frame { border: 2px solid var(--ink); }
@@ -209,6 +218,50 @@ h2.frame-label::after { content: ""; display: block; width: 48px; height: 8px; m
 /* What I'd improve next is the reviewer's to-do, stuck under the case on a sticky note. */
 .case-next { max-width: 780px; margin-top: 32px; padding: 18px 22px 20px; border-radius: 2px; background: var(--sticky); color: var(--sticky-ink); box-shadow: 0 2px 0 rgb(0 0 0 / 5%), 0 10px 18px -10px rgb(0 0 0 / 30%); transform: rotate(-0.6deg); }
 .case-next p { margin-bottom: 0; }
+
+/* On the home teaser, a scribbled pointer to the second case study, under the button. */
+.case-teaser-next { margin: 10px 0 0 4px; font-size: 23px; transform: rotate(-1deg); }
+.case-teaser-next a { display: inline-block; min-height: 44px; padding-top: 8px; color: inherit; text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
+/* The second case study hangs off the first: a scribbled note beside its caption names the standard it builds on. */
+.case-label-row { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 0 10px; margin-bottom: 10px; }
+.case-label-row .frame-label { margin-bottom: 0; }
+.case-link { font-size: 23px; }
+/* In the Results column the impact cells sit right under the heading, so they drop the divider above them. */
+.case-impact .impact { margin-top: 0; padding-top: 0; border-top: 0; }
+.case-impact .impact h4 { display: none; }
+/* Two redrawn visuals under the case: the skills as a flow, and an evidence image with dummy data. */
+.case-visuals { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: 32px; margin-top: 8px; padding-top: 20px; border-top: 1px dashed var(--line); }
+.case-visual h3 { margin-bottom: 12px; }
+.skill-flow { display: grid; gap: 22px; margin: 0; padding: 0; list-style: none; }
+.skill-step { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px; padding: 10px 14px; border: 1.5px solid var(--ink); border-radius: 6px; background: var(--paper); }
+/* The pen draws the arrow between steps. */
+.skill-step + .skill-step::before { content: "↓"; position: absolute; left: 20px; top: -22px; font: 600 21px/22px var(--hand); color: var(--pen); }
+.skill-src { border: 1.5px dashed var(--muted); }
+.skill-name { font-size: 15px; font-weight: 800; }
+.skill-text { grid-column: 1; font-size: 14px; line-height: 1.45; color: var(--muted); }
+.skill-who { grid-column: 2; grid-row: 1 / span 2; align-self: center; font: 600 21px/1 var(--hand); color: var(--muted); }
+.skill-who-qa { color: var(--pen); }
+.ev-board { container-type: inline-size; }
+.ev { margin: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 6px; background: var(--paper); }
+.ev-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: 12px 14px; background: var(--ink); color: var(--paper); }
+.ev-title { margin: 0; font-size: 14px; font-weight: 800; line-height: 1.35; }
+.ev-meta { margin: 4px 0 0; font-size: 12px; color: #c9c8c0; }
+.ev-badge { flex: none; padding: 3px 9px; border-radius: 4px; background: var(--pen); font-size: 12px; font-weight: 800; letter-spacing: 0.04em; }
+.ev-panels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; padding: 12px 14px 14px; }
+.ev-cap { margin: 0 0 6px; font-size: 13px; font-weight: 700; }
+.ev-screen { padding: 6px 10px; border: 1px solid var(--line); border-radius: 8px; background: #f7f7f4; }
+.ev-row { position: relative; display: flex; justify-content: space-between; gap: 8px; margin: 0; padding: 5px 6px; font-size: 13px; font-variant-numeric: tabular-nums; }
+/* The marked row gets the red box and a numbered pin, the way the skill marks evidence. */
+.ev-mark { margin-top: 4px; outline: 2px solid var(--pen); font-weight: 700; }
+.ev-num { position: absolute; top: -9px; right: -9px; width: 18px; height: 18px; border-radius: 50%; background: var(--pen); color: var(--paper); font-size: 11px; line-height: 18px; text-align: center; }
+.ev-foot { display: grid; gap: 4px; margin: 0; padding: 10px 14px 12px; background: #fdeeed; font-size: 13px; line-height: 1.45; }
+.ev-foot div { display: grid; grid-template-columns: 68px minmax(0, 1fr); gap: 8px; }
+.ev-foot dt { font-weight: 700; }
+.ev-foot dd { margin: 0; }
+.ev-note { margin: 6px 0 0 4px; font-size: 21px; transform: rotate(-1deg); }
+@container (max-width: 380px) {
+  .ev-panels { grid-template-columns: minmax(0, 1fr); }
+}
 
 /* Experience and the other timeline-like lists */
 .job { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 32px; padding: 24px 0; border-top: 1px solid var(--line); }
@@ -291,7 +344,9 @@ img.logo { border: 1px solid var(--line); background: #fff; width: auto; max-wid
 }
 @container (min-width: 760px) {
   .impact-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; }
-  .impact-stats > div { grid-column: auto; display: flex; padding: 0 20px; }
+  /* Undo the row layout's centring, which would otherwise centre and right-align the column's lines. */
+  .impact-stats > div { grid-column: auto; display: flex; align-items: stretch; padding: 0 20px; }
+  .impact-stats dt, .impact-detail { align-self: auto; }
   .impact-stats > div:first-child { padding-left: 0; }
   .impact-stats > div + div { border-top: 0; border-left: 1px dashed var(--line); padding-top: 0; }
   .impact-val { margin-bottom: 4px; }
@@ -502,10 +557,15 @@ html:has(.group-tabs) { scroll-padding-top: calc(var(--bar-h, 65px) + var(--tabs
   .flow-head { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .teaser-visual { min-height: 232px; }
   .flow-step:nth-child(3n)::after { display: none; }
+  .flow-branch { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .case-results { grid-column: 1 / -1; display: grid; grid-template-columns: 220px 1fr; column-gap: 32px; }
   .case-results h3 { grid-column: 1 / -1; }
   .case-results .note-inline { grid-column: 1; }
   .case-results ul { grid-column: 2; grid-row: 2 / span 2; }
+  /* The second case's results span the row too: impact cells on the left, the result notes beside them. */
+  .case-impact { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 32px; align-items: start; }
+  .case-impact h3 { grid-column: 1 / -1; }
+  .case-impact ul { grid-column: 2; grid-row: 2; }
   .note-avail { right: -20px; }
 }
 @media (max-width: 860px) {
@@ -513,7 +573,9 @@ html:has(.group-tabs) { scroll-padding-top: calc(var(--bar-h, 65px) + var(--tabs
   .flow, .flow-head { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .flow-step:nth-child(3n)::after { display: block; }
   .flow-step:nth-child(2n)::after { display: none; }
-  .flow-branch { flex-direction: column; align-items: flex-start; gap: 6px; }
+  .flow-branch { grid-template-columns: minmax(0, 1fr); }
+  .flow-branch .note { text-align: left; }
+  .flow-hotfix { grid-column: 1; }
   .teaser-grid, .foot-inner { grid-template-columns: 1fr; }
   /* Touch tablets and phones: the tabs stay on one row that scrolls sideways, so the stuck strip stays short. */
   .group-tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-top: 8px; padding-bottom: 10px; }
@@ -532,6 +594,7 @@ html:has(.group-tabs) { scroll-padding-top: calc(var(--bar-h, 65px) + var(--tabs
   .note-avail { width: auto; margin-top: 6px; font-size: 28px; }
   .note-avail .arrow-avail { display: none; }
   .pair { grid-template-columns: minmax(0, 1fr); }
+  .case-visuals { grid-template-columns: minmax(0, 1fr); }
   .connector { height: 72px; margin-top: 0; }
   .connector::before { left: 50%; right: auto; top: 0; bottom: 0; border-top: 0; border-left: 2px dashed var(--pen); }
   .earlier-grid { grid-template-columns: minmax(0, 1fr); }
@@ -551,7 +614,9 @@ html:has(.group-tabs) { scroll-padding-top: calc(var(--bar-h, 65px) + var(--tabs
   .proof-notes { grid-template-columns: minmax(0, 1fr); gap: 20px; margin-top: 20px; padding: 0; }
   .proof-left, .proof-right { grid-column: 1; }
   .proof-note .sticky-quote { transform: none; }
-  .flow-step:nth-child(n)::after { display: block; content: "↓"; right: auto; left: 24px; top: auto; bottom: -26px; }
+  /* A wider gap so the whole down arrow fits between the cards instead of hiding under the next one. */
+  .flow { row-gap: 36px; }
+  .flow-step:nth-child(n)::after { display: block; content: "↓"; right: auto; left: 22px; top: auto; bottom: -33px; z-index: 1; line-height: 30px; }
   .flow-step:last-child::after { display: none; }
   .bar { gap: 8px; }
   .bar-name { font-size: 15px; gap: 8px; }
@@ -568,6 +633,8 @@ html:has(.group-tabs) { scroll-padding-top: calc(var(--bar-h, 65px) + var(--tabs
   .case-cols, .case-results, .teaser-cols { grid-template-columns: 1fr; display: grid; }
   .teaser-cols { gap: 8px; }
   .case-results ul { grid-column: 1; grid-row: auto; }
+  .case-impact { grid-template-columns: minmax(0, 1fr); }
+  .case-impact ul { grid-column: 1; grid-row: auto; }
   .know-notes, .tool-cards, .notes { grid-template-columns: minmax(0, 1fr); }
   .know-note:nth-child(n), .tool-card:nth-child(n) { transform: none; }
   .do-list { grid-template-columns: 1fr; }
@@ -611,7 +678,7 @@ html:has(.group-tabs) { scroll-padding-top: calc(var(--bar-h, 65px) + var(--tabs
 @media print {
   @page { margin: 14mm; }
   body { background: #fff; font-size: 10.5pt; line-height: 1.5; }
-  .bar, .skip, .hero-actions, .note, .connector, #case-study, #work, #earlier, .viewer, #recommendations, #contact, .foot, p.frame-label, details.clients > summary { display: none !important; }
+  .bar, .skip, .hero-actions, .note, .connector, #case-study, #qa-skills, #work, #earlier, .viewer, #recommendations, #contact, .foot, p.frame-label, details.clients > summary { display: none !important; }
   .print-only { display: block; }
   .page-title, .page-lede { display: none; }
   .print-header { margin-bottom: 14px; }

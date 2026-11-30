@@ -3,7 +3,7 @@
   "title": "Software Quality Assurance Engineer",
   "headline": "Quality starts before the first line of code.",
   "headlineMark": "before",
-  "heroSummary": "Software QA Engineer with 7+ years testing web, mobile, and API products across logistics, e-commerce, fintech, and agritech. Currently leading and mentoring the QA team across squads, setting the standards and metrics we work by, and exploring AI-assisted testing to make QA faster and more reliable.",
+  "heroSummary": "Software QA Engineer with 7+ years testing web, mobile, and API products across logistics, e-commerce, fintech, and agritech. Currently leading and mentoring the QA team across squads, setting the standards and metrics we work by, and building AI agent skills that let every role write and run test cases.",
   "photo": "assets/img/profile.jpg",
   "summary": [
     "Software Quality Assurance Engineer with 7+ years of experience testing web and mobile products across logistics, e-commerce, fintech, and agritech. Hands-on in manual and automated testing across Mobile, Website, and API, as well as performance testing. Currently leading and mentoring the QA team across multiple products and squads, defining QA standards and release-readiness practices, and working closely with Product, Engineering, and Design to catch defects early.",
@@ -290,6 +290,60 @@
     "next": "Back every explanation of a metric drop with data, add owners and targets to each action item, define explicit release go/no-go criteria and hotfix severity levels, and keep refining metric thresholds based on real usage.",
     "metricsNote": "Team averages. Q4 2025 was the first audit."
   },
+  "skillsCase": {
+    "title": "Turning the QA Standard into AI Agent Skills",
+    "meta": "Mengantar · Claude Code plugin · used by every squad and role",
+    "link": "the standard above, made runnable",
+    "teaser": "next: the standard, turned into AI agent skills",
+    "problem": "The QA standard gave every squad one format, but following it was still slow, manual work. Writing a task's test cases from the PRD, running them, capturing evidence, filing feedback tickets, and preparing a release could take a few days. The format also lived mostly in QA's heads, so other roles had to wait for QA, even to check their own work.",
+    "goal": "Put the standard into tools anyone on the team can run, so every squad gets the same format and testing no longer waits on QA.",
+    "actions": [
+      "Built four Claude Code skills and shipped them as one plugin in the company's shared skill marketplace.",
+      "**Create test case:** sets up each cycle's testing report and writes test cases from the PRD, the Jira ticket, and the Figma final design, checked against the source code.",
+      "**Execute test case:** runs test cases on web (Playwright), Android (adb and Maestro), WordPress, and the Public API, then writes the status, actual result, and an evidence image back to the report.",
+      "**Create feedback ticket:** turns a failing case into a Jira feedback ticket with the evidence attached, logs it in the report, and handles the retest.",
+      "**Release prep:** creates the release story, the checklists, and the sanity and smoke tests for each release.",
+      "Built the role rules into the skills: anyone can create and execute test cases, while feedback tickets, retests, and release prep stay with QA."
+    ],
+    "impact": {
+      "title": "What changed",
+      "metrics": [
+        { "was": "a few days", "value": "a few hours", "label": "Test cases for one task", "detail": "Writing and running them, from the PRD to evidence in the report." },
+        { "value": "All", "label": "Squads and roles", "detail": "QA and non-QA alike create and execute test cases." }
+      ],
+      "note": "Time saved is an estimate from day-to-day use."
+    },
+    "results": [
+      "**Testing beyond QA:** product managers, designers, and engineers create and execute test cases themselves, in the same format QA uses.",
+      "**One format by default:** test cases, evidence, and tickets look the same in every squad, because the skills write them.",
+      "**Shaped by its users:** the design team asked for test cases to follow their Figma final design, and it became part of the create test case skill."
+    ],
+    "flow": {
+      "title": "How the skills fit together",
+      "steps": [
+        { "title": "PRD, Jira ticket, Figma design", "text": "The task's sources.", "source": true },
+        { "title": "Create test case", "text": "Test cases written into the cycle's testing report.", "who": "anyone" },
+        { "title": "Execute test case", "text": "Status, actual result, and evidence written back.", "who": "anyone" },
+        { "title": "Create feedback ticket", "text": "Only when a case fails, with the evidence attached. Retest included.", "who": "QA" },
+        { "title": "Release prep", "text": "Release story, checklists, sanity and smoke tests.", "who": "QA" }
+      ]
+    },
+    "evidence": {
+      "title": "An evidence image, as the skill draws it",
+      "id": "TC-07",
+      "name": "Order total in the app matches the web",
+      "meta": "dev · Android emulator and web dashboard · test account",
+      "status": "FAIL",
+      "panels": [
+        { "caption": "1. App, checkout", "rows": [["Subtotal", "Rp120.000"], ["Shipping", "Rp18.000"], ["Total", "Rp141.000", 1]] },
+        { "caption": "2. Web, order detail", "rows": [["Subtotal", "Rp120.000"], ["Shipping", "Rp18.000"], ["Total", "Rp138.000", 2]] }
+      ],
+      "expected": "The total in the app matches the web: Rp138.000.",
+      "actual": "① App Rp141.000, ② web Rp138.000. The app adds a Rp3.000 fee the web leaves out. Feedback ticket filed.",
+      "note": "redrawn with dummy data"
+    },
+    "next": "Measure the time saved from real runs instead of estimates, and move the Public API regression and issue reproduction skills into the plugin once their test data lives in a shared repository."
+  },
   "assessments": {
     "title": "Hiring Assessments",
     "year": "2021 - 2023",
@@ -413,6 +467,30 @@
   ],
   "recommendations": [
     {
+      "name": "Amiroh Qurrota A'yun",
+      "role": "Product Manager",
+      "photo": "assets/img/recommendations/amiroh.jpg",
+      "text": "Kang Desphi has a real sense of ownership for every product or feature he takes on. He treats it like it’s his own, and we can feel that in how much he cares about getting it right. He doesn’t see QA as the last checkpoint before release, but as a responsibility for the whole experience. He doesn’t just find bugs that need fixing, he also looks for better solutions and a better experience for the product. He is also very easygoing, so everyone on the team is happy to work with him"
+    },
+    {
+      "name": "Wedhana Puthera",
+      "role": "Quality Assurance Engineer",
+      "photo": "assets/img/recommendations/wedhana.jpg",
+      "text": "I had the pleasure of working with kang Desphi for over two years, and I can confidently say that he is an excellent QA Lead and a great person to work with.\nOne of his most valuable contributions was transforming and improving our QA documentation system, making our processes more structured, organized, and consistent. His initiative helped the QA team work more efficiently, maintain better documentation standards, and establish a clearer workflow across projects.\nBeyond his technical expertise and leadership skills, what I truly appreciate about him is his willingness to share knowledge and experiences with the team. He is always open to discussions, sharing insights, and helping others grow professionally.\nHe is not only focused on delivering quality results but also on building a stronger, more organized, and collaborative QA team. His leadership, attention to detail, and continuous improvement mindset make him a valuable asset to any organization.\nI highly recommend him to any team looking for a dedicated, knowledgeable, and supportive QA Leader."
+    },
+    {
+      "name": "Sigit Heri Wibowo",
+      "role": "Software Quality Assurance",
+      "photo": "assets/img/recommendations/sigit.jpg",
+      "text": "I had the pleasure of working with Desphi at Mengantar, where Desphi served as my lead. Desphi is someone who is never satisfied with \"good enough.\" He constantly explore new ideas and approaches, and keep pushing until the result is truly better. That mindset raised the quality of everything our team delivered. Desphi is highly professional, and just as importantly, an excellent partner and mentor. As a lead, he don't simply delegate tasks and step back. He work alongside the team, offering guidance, feedback, and support whenever needed, which helped me grow both technically and professionally.\nAny team would be fortunate to have Desphi as a colleague or leader. Im strongly recommend him without hesitation."
+    },
+    {
+      "name": "Bona Juliana Simanullang",
+      "role": "QA Engineer",
+      "photo": "assets/img/recommendations/bona.jpg",
+      "text": "mas Desphi is a supportive and knowledgeable QA Lead with strong leadership skills. They provide clear guidance, encourage teamwork, and always support the team's growth. I truly appreciate their mentorship and commitment to maintaining software quality. It's a pleasure to work with them...."
+    },
+    {
       "name": "Aubry Sahadat Mayasa",
       "role": "Product Designer",
       "photo": "assets/img/recommendations/aubry.jpg",
@@ -435,12 +513,6 @@
       "role": "Quality Assurance Engineer",
       "photo": "assets/img/recommendations/bagas.jpg",
       "text": "I worked under Desphi, and he's a great lead to have. He's easy to talk to, and you can bring him questions anytime without it feeling awkward. He knows QA well and is good at figuring out what matters most before a release. He gives clear direction but still lets you work things out on your own. A supportive lead with a solid QA mindset."
-    },
-    {
-      "name": "Indra Prasetya",
-      "role": "Backend Engineer",
-      "photo": "assets/img/recommendations/indra.jpg",
-      "text": "He's good QA Engineer and analyst problem."
     },
     {
       "name": "Adinda Dwi Putri Wahyuni",
@@ -565,10 +637,13 @@
   "cvUrl": "https://drive.google.com/uc?export=download&id=1x5IjS5VYK3cgNaJh23TKadtP98V1HhaS",
   "testimonialGroups": [
     { "label": "from QA Engineers", "paper": "yellow", "members": [
-      { "name": "enie yuliani", "highlight": "one of the most thoughtful leads I have worked with" },
-      { "name": "Eko Puji Santoso", "highlight": "one of the best parts of my time on the team" },
-      { "name": "Bagas Gizkara", "highlight": "good at figuring out what matters most before a release" },
       { "name": "Muhammad Ridwan Maulana", "highlight": "an exceptional Quality Assurance professional" },
+      { "name": "Eko Puji Santoso", "highlight": "one of the best parts of my time on the team" },
+      { "name": "enie yuliani", "highlight": "one of the most thoughtful leads I have worked with" },
+      { "name": "Wedhana Puthera", "highlight": "transforming and improving our QA documentation system" },
+      { "name": "Sigit Heri Wibowo", "highlight": "never satisfied with \"good enough.\"" },
+      { "name": "Bona Juliana Simanullang", "highlight": "provide clear guidance, encourage teamwork" },
+      { "name": "Bagas Gizkara", "highlight": "good at figuring out what matters most before a release" },
       { "name": "Erna Novia Safitri", "highlight": "very detailed and critical" }
     ] },
     { "label": "from Developers/Engineers", "paper": "green", "members": [
@@ -577,8 +652,7 @@
       { "name": "Ariya Agustian Riyadhi", "highlight": "played a key role in finding and fixing a particularly tricky bug" },
       { "name": "Joseph Sanjaya", "highlight": "place software under severe stress to test its mettle" },
       { "name": "Otrinanda Gandhi", "highlight": "seorang profesional QA yang luar biasa" },
-      { "name": "Abdul Hafiidh S", "highlight": "dedication to ensuring exceptional product quality" },
-      { "name": "Indra Prasetya", "highlight": "good QA Engineer" }
+      { "name": "Abdul Hafiidh S", "highlight": "dedication to ensuring exceptional product quality" }
     ] },
     { "label": "from Designers", "paper": "pink", "members": [
       { "name": "Aubry Sahadat Mayasa", "highlight": "genuinely cares about how the product feels for the user" },
@@ -589,6 +663,7 @@
       { "name": "Rizky Destian", "highlight": "a professional and great QA Engineer" }
     ] },
     { "label": "from Product/Project Managers", "paper": "blue", "members": [
+      { "name": "Amiroh Qurrota A'yun", "highlight": "a real sense of ownership for every product or feature he takes on" },
       { "name": "Deska Rizka Amalia", "highlight": "ability to test applications thoroughly and accurately" },
       { "name": "Kurnia Dwi Utami", "highlight": "incredibly detail-oriented" },
       { "name": "Irfan Nurdin Salman", "highlight": "meticulous and dedicated Quality Assurance professional" },
@@ -600,7 +675,7 @@
     ] }
   ],
   "experienceNote": "7+ years of software QA across logistics, e-commerce, fintech, and agritech, from manual tester to leading QA across squads at Mengantar. The same experience is in my [CV as a PDF](https://drive.google.com/uc?export=download&id=1x5IjS5VYK3cgNaJh23TKadtP98V1HhaS).",
-  "portfolioNote": "How I work, shown through a QA case study, recent test automation, and test samples from earlier projects. Company code stays private, so company work is shown through results and redacted samples. Older documents are in the [portfolio PDF on Google Drive](https://drive.google.com/file/d/1DZ8hUoDxk39mnony1qar-9XTPzeLlc9P/view?usp=sharing).",
+  "portfolioNote": "How I work, shown through two QA case studies, recent test automation, and test samples from earlier projects. Company code stays private, so company work is shown through results and redacted samples. Older documents are in the [portfolio PDF on Google Drive](https://drive.google.com/file/d/1DZ8hUoDxk39mnony1qar-9XTPzeLlc9P/view?usp=sharing).",
   "testimonialsNote": "Recommendations from QA engineers, developers, designers, product and project managers, and teammates outside tech I have worked with, written on my LinkedIn profile. [Read the originals on LinkedIn](https://www.linkedin.com/in/despisatria/details/recommendations/).",
   "contactNote": "Need testing, test automation, or a clearer QA process? I take on freelance and part-time projects alongside my full-time role.",
   "howIWork": {
@@ -608,11 +683,11 @@
     "intro": "The flow from the QA guide book I wrote for our squads. QA takes part in every phase, from the first requirement to the release in production.",
     "note": "QA starts here, before any code",
     "steps": [
-      { "title": "Requirement & design", "text": "Join context gathering, design review, and grooming. Flag cases the design or PRD misses, dependencies, and the impact on existing features." },
-      { "title": "Sprint planning", "text": "Estimate testing effort, ask to split stories that are too big, and make sure estimates leave room to fix QA feedback." },
-      { "title": "During the sprint", "text": "A QA subtask on every story, test cases in a shared template, execution against acceptance criteria, and bugs filed as feedback tickets." },
-      { "title": "Sprint review", "text": "Present the test summary and demo each story from its test cases: the happy path first, then edge cases." },
-      { "title": "Release preparation", "text": "Sanity and targeted regression on staging, a release test report, the go-ahead to PM and Tech Lead, then sanity and smoke tests in production." }
+      { "title": "Requirement & design", "text": "Join context gathering, design review, and grooming. Flag cases the design or PRD misses, dependencies, and the impact on existing features.", "output": "PRD and design feedback" },
+      { "title": "Sprint planning", "text": "Estimate testing effort, ask to split stories that are too big, and make sure estimates leave room to fix QA feedback.", "output": "QA estimate per story" },
+      { "title": "During the sprint", "text": "A QA subtask on every story, test cases in a shared template, execution against acceptance criteria, and bugs filed as feedback tickets.", "output": "Test cases, evidence, feedback tickets", "skill": "with AI skills: create & execute test case, feedback ticket" },
+      { "title": "Sprint review", "text": "Present the test summary and demo each story from its test cases: the happy path first, then edge cases.", "output": "Test summary and story demo" },
+      { "title": "Release preparation", "text": "Sanity and targeted regression on staging, a release test report, the go-ahead to PM and Tech Lead, then sanity and smoke tests in production.", "output": "Release test report and go-ahead", "skill": "with the release prep skill" }
     ],
     "branch": {
       "note": "any time production breaks",
@@ -626,7 +701,7 @@
     { "title": "Manual and exploratory testing", "text": "Web, mobile, and API, plus performance testing with JMeter.", "proof": { "label": "see earlier test samples", "url": "portfolio#earlier" } },
     { "title": "Customer issues and integrations", "text": "Reproduce and triage escalated issues, and help partners integrate through the Public API and WooCommerce plugin.", "proof": { "label": "read what Customer Support says", "url": "testimonials#from-non-tech-teams" } },
     { "title": "Mentoring", "text": "1-on-1s, knowledge sharing, and hands-on guidance for QA engineers.", "proof": { "label": "read what my team says", "url": "testimonials" } },
-    { "title": "AI-assisted testing", "text": "Claude Code for test design, test data investigation, and automation.", "proof": { "label": "see a test suite built with it", "url": "portfolio#ceria-belajar-automation" } }
+    { "title": "AI-assisted testing", "text": "Claude Code skills that let every role write and run test cases in the QA standard, plus AI-assisted test design and automation.", "proof": { "label": "see the AI skills case study", "url": "portfolio#qa-skills" } }
   ],
   "featuredQuote": {
     "from": "enie yuliani",
