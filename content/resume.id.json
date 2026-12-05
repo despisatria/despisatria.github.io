@@ -1,0 +1,403 @@
+{
+  "headline": "Kualitas dimulai sebelum baris kode pertama.",
+  "headlineMark": "sebelum",
+  "heroSummary": "Software QA Engineer dengan pengalaman 7+ tahun menguji produk web, mobile, dan API di bidang logistik, e-commerce, fintech, dan agritech. Saat ini memimpin dan membimbing tim QA lintas squad, menetapkan standar dan metrik yang menjadi acuan kerja kami, serta membangun AI agent skill yang memungkinkan setiap role menulis dan menjalankan test case.",
+  "summary": [
+    "Software Quality Assurance Engineer dengan pengalaman 7+ tahun menguji produk web dan mobile di bidang logistik, e-commerce, fintech, dan agritech. Terbiasa melakukan manual dan automated testing untuk Mobile, Website, dan API, serta performance testing. Saat ini memimpin dan membimbing tim QA di berbagai produk dan squad, menyusun standar QA dan praktik kesiapan rilis, serta bekerja erat dengan tim Product, Engineering, dan Design untuk menangkap defect sejak awal.",
+    "Saya berfokus membangun kualitas di seluruh proses delivery, bukan hanya di akhir, dan terus mencari tools serta metode yang lebih baik, termasuk testing berbantuan AI, agar QA lebih cepat dan andal."
+  ],
+  "experience": [
+    {
+      "about": "Mengantar adalah platform agregator pengiriman yang berfokus membantu bisnis dan pelanggan mengatasi tantangan pengiriman berbasis Cash on Delivery (COD). Kami menyediakan solusi yang efisien dan andal untuk memastikan barang sampai dengan aman ke tangan pelanggan.",
+      "roles": [
+        {
+          "type": "Purnawaktu",
+          "points": [
+            "Memimpin dan mengoordinasikan aktivitas QA di berbagai squad dan produk, memastikan standar kualitas dan proses testing yang konsisten.",
+            "Menyusun dan menerapkan standar, alur kerja, dan dokumentasi QA, termasuk template test case, panduan pelaporan bug, dan checklist kesiapan rilis, sehingga pekerjaan QA lebih terstruktur dan terlihat di setiap squad.",
+            "Berkontribusi aktif sejak fase requirement dan desain dengan me-review spesifikasi, mengidentifikasi risiko, dan memberi feedback lebih awal untuk mencegah defect.",
+            "Menetapkan dan memantau metrik serta pelaporan QA (test coverage, defect detection, defect leakage, execution rate) untuk mendukung keputusan kualitas berbasis data.",
+            "Membimbing dan mendukung anggota tim QA melalui sesi 1-on-1, knowledge sharing, dan pendampingan langsung untuk meningkatkan kemampuan teknis dan analitis mereka.",
+            "Berkolaborasi dengan stakeholder untuk menyelaraskan strategi QA dengan tujuan bisnis dan prioritas produk.",
+            "Menangani isu customer support yang dieskalasi di seluruh platform: mereproduksi dan melakukan triage, menemukan akar masalah, dan berkoordinasi dengan tim Engineering untuk menyelesaikannya.",
+            "Mendampingi partner yang berintegrasi dengan platform Mengantar melalui Public API dan plugin WooCommerce, termasuk pendampingan langsung di lokasi, agar integrasi mereka selesai dan tervalidasi.",
+            "Mengidentifikasi dan mengevaluasi fitur yang cocok untuk test automation, sekaligus mendukung adopsi tools dan framework automation bila relevan.",
+            "Memimpin dan berkontribusi pada automation suite dengan total 800+ test case: Playwright untuk Public & Partner API (260+), checkout Formulir Web (300+), dan web app Mengantar (190+), serta Maestro Studio untuk Formulir mobile (50+), dengan CI di GitHub Actions, laporan Allure, dan ringkasan Slack setiap kali run.",
+            "Memangkas regression Public API dari sekitar 2 hari kerja testing manual di Postman menjadi run otomatis 20 menit di setiap deploy, mencakup sekitar 90% skenario. Selama membangun suite ini, ditemukan 16 defect yang semuanya sudah dilaporkan dan diperbaiki.",
+            "Menerapkan alur kerja berbantuan AI (Claude Code) untuk mempercepat test design, investigasi test data, dan pengembangan automation."
+          ]
+        },
+        {
+          "type": "Purnawaktu",
+          "points": [
+            "Memegang tanggung jawab QA untuk proyek aplikasi mobile dan web, mengarahkan prioritas testing, dan memfasilitasi kolaborasi dengan PM dan Developer.",
+            "Berkolaborasi dengan tim Product dengan memberi masukan QA sejak awal untuk mencegah potensi defect dan mengurangi rework.",
+            "Membuat dokumentasi testing yang detail, lengkap, dan terstruktur (Spreadsheet dan Coda).",
+            "Mengembangkan dan menjalankan automation script dengan Maestro Studio (Android).",
+            "Melakukan API testing (Postman dan Charles Proxy).",
+            "Mengidentifikasi, mencatat, mendokumentasikan secara menyeluruh, dan melacak bug (Jira).",
+            "Mengoordinasikan siklus regression, sanity, dan smoke testing sebelum rilis ke production.",
+            "Menginvestigasi isu yang dilaporkan pengguna dan berkoordinasi dengan developer dan stakeholder agar cepat terselesaikan."
+          ]
+        }
+      ]
+    },
+    {
+      "about": "Ditempatkan di Agree Tribe, khususnya Agree Field Assistant, Agree Mart, dan Agree Ecosystem, sebagai QA Engineer. Agree adalah produk digital Telkom Indonesia yang menghubungkan semua pemangku kepentingan di sektor agrikultur, termasuk pertanian, perikanan, dan peternakan, ke dalam satu ekosistem digital yang terintegrasi lewat platform digital.",
+      "roles": [
+        {
+          "type": "Purnawaktu",
+          "points": [
+            "Memimpin aktivitas QA dan membimbing QA junior, mendorong test planning, knowledge sharing, dan koordinasi lintas tim.",
+            "Me-review requirement dan desain bersama tim Product untuk menangkap potensi defect lebih awal dan mengurangi rework.",
+            "Mengembangkan dan menjalankan automation script menggunakan Katalon Studio (Android, iOS, dan Website).",
+            "Melakukan API testing (Postman dan Charles Proxy) dan performance testing (JMeter).",
+            "Mendokumentasikan test scenario (Spreadsheet dan Coda), melacak bug (Jira dan Coda), dan mengoordinasikan siklus regression, sanity, dan smoke testing di setiap rilis production.",
+            "Berkoordinasi dengan tim lintas fungsi untuk menyelesaikan bug yang dilaporkan pengguna dan memfasilitasi demo ke pengguna."
+          ]
+        }
+      ]
+    },
+    {
+      "about": "Finansialku adalah aplikasi keuangan yang membantu pengguna mengelola keuangan dan menyusun rencana keuangan, sehingga pengeluaran lebih terkendali dan tujuan keuangan lebih mudah tercapai.",
+      "roles": [
+        {
+          "type": "Purnawaktu",
+          "points": [
+            "Bekerja bersama tim IT untuk merilis produk berkualitas tinggi dengan cepat, tanpa mengorbankan keyakinan pada kualitasnya.",
+            "Bermitra dengan tim Design untuk menganalisis alur fitur baru dan memperjelas kebutuhan sistem sejak awal, sehingga mengurangi miskomunikasi dan rework.",
+            "Mendokumentasikan test scenario (Spreadsheet) dan melacak bug (GitLab dan Coda).",
+            "Mengoordinasikan siklus regression, sanity, dan smoke testing sebelum rilis ke production.",
+            "Mengembangkan dan menjalankan automation script menggunakan Katalon Studio (Android dan Website) serta melakukan API testing (Postman).",
+            "Menyelesaikan bug yang dilaporkan pengguna bersama tim lintas fungsi dan memberikan dukungan teknis langsung, termasuk memandu navigasi aplikasi dan troubleshooting."
+          ]
+        }
+      ]
+    },
+    {
+      "about": "Berbasis proyek Dicicilaja.com milik Adira. Dicicilaja.com adalah aplikasi pembiayaan serbaguna dari Adira yang menyediakan transaksi pembiayaan dengan produk layanan menarik dari mitra tepercaya di seluruh Indonesia.",
+      "roles": [
+        {
+          "type": "Paruh waktu",
+          "points": [
+            "Membuat dokumentasi testing yang detail, lengkap, dan terstruktur (Spreadsheet).",
+            "Melakukan functional testing dan mendokumentasikan bug (Spreadsheet).",
+            "Membantu Project Manager dan mengelola tim freelance agar eksekusi dan koordinasi proyek berjalan lancar."
+          ]
+        }
+      ]
+    }
+  ],
+  "portfolio": [
+    {
+      "meta": "Proyek pribadi · Maret 2026 - Sekarang",
+      "teaser": "Web app belajar gratis tanpa iklan untuk anak TK di Indonesia, yang saya rancang, bangun, dan terus saya rilis.",
+      "preview": { "alt": "Halaman utama Ceria Belajar dengan kategori belajar seperti Dunia Alfabet, Dunia Angka, dan Ayo Membaca" },
+      "intro": "Web app game edukasi gratis tanpa iklan untuk anak PAUD dan TK di Indonesia, yang saya rancang, bangun, dan rilis sendiri sebagai independent builder dengan bantuan AI.",
+      "points": [
+        "8+ kategori belajar: huruf, angka, Hijaiyah dan Iqro, membaca, mengetik, mencocokkan, warna, bahasa Inggris, sains, dan matematika, lengkap dengan audio dan musik.",
+        "Profil untuk beberapa anak dengan progres masing-masing, serta sistem medali untuk memantau belajar.",
+        "Bisa dipasang sebagai Progressive Web App dan dipakai di ponsel, tablet, maupun komputer. Tetap jalan offline setelah dimuat atau dipasang.",
+        "Tanpa akun dan tanpa tracking: progres setiap anak tersimpan di perangkat, dan fitur Backup & Restore memindahkannya ke ponsel baru.",
+        "Pojok khusus orang tua berisi panduan menemani anak bermain, FAQ, dan pengaturan.",
+        "26 rilis, dari v1.0.0 pada Maret 2026 hingga v1.18.2 pada Oktober, masing-masing dicatat di changelog publik."
+      ],
+      "notes": [
+        "**Dibangun dengan:** React dan TypeScript di atas Vite, di-deploy di Cloudflare Pages.",
+        "**Dites dengan:** suite Playwright publik, dijelaskan di proyek berikutnya."
+      ],
+      "links": [
+        { "label": "Buka aplikasinya" },
+        { "label": "Catatan rilis" },
+        { "label": "Tentang proyek ini" }
+      ]
+    },
+    {
+      "meta": "Proyek pribadi · 2026 · Repository publik",
+      "teaser": "Suite Playwright publik untuk aplikasi tersebut, dengan CI dan laporan Allure live. Suite ini menemukan 3 bug di sistem reward, dan semuanya sudah diperbaiki.",
+      "preview": { "alt": "Ringkasan laporan Allure: 72 test case, 100% passed, dijalankan oleh GitHub Actions" },
+      "intro": "Test suite end-to-end untuk aplikasi saya sendiri, Ceria Belajar. Karena aplikasinya milik saya, semuanya publik: kode, pipeline CI, dan laporan test yang live.",
+      "points": [
+        "72 test run otomatis yang mencakup profil anak, medali, dan bintang, di desktop dan viewport mobile.",
+        "Menemukan 3 bug di sistem reward aplikasi: 19 dari 32 medali membuka reward yang salah, penghitung medali melewatkan satu medali, dan dua layar menampilkan jumlah bintang yang berbeda untuk anak yang sama. Ketiganya sudah diperbaiki dan kini dijaga oleh regression test.",
+        "Menemukan celah aksesibilitas (kontrol yang tidak bisa dipakai dengan keyboard atau screen reader, dan animasi yang mengabaikan pengaturan reduce motion) lalu memperbaikinya di aplikasi.",
+        "Laporan yang mudah dibaca: setiap test menjelaskan apa yang diverifikasi dan tampil sebagai langkah Given / When / Then di laporan Allure."
+      ],
+      "notes": [
+        "**Pendekatan:** Page Object Model, test data disiapkan lewat localStorage alih-alih setup UI yang lambat, locator yang mengutamakan aksesibilitas, dan bug yang sudah diketahui dicatat sebagai expected-failure test yang otomatis memberi tanda begitu perbaikannya rilis.",
+        "**Tools:** Playwright, TypeScript, GitHub Actions, Allure, GitHub Pages."
+      ],
+      "links": [
+        { "label": "Repository GitHub" },
+        { "label": "Laporan Allure live" }
+      ]
+    },
+    {
+      "title": "Suite Test Automation",
+      "teaser": "800+ test case otomatis di empat suite. Regression Public API turun dari sekitar 2 hari kerja manual menjadi 20 menit di setiap deploy.",
+      "intro": "800+ test case otomatis di empat suite yang saya pimpin dan ikut kembangkan, semuanya mengikuti satu struktur yang konsisten. Kodenya milik perusahaan, jadi yang ditampilkan di sini hanya gambaran umumnya.",
+      "points": [
+        "**Public & Partner API** (Playwright): 260+ test case untuk pembuatan order, ongkos kirim, alamat, waktu pickup, dan batch.",
+        "**Formulir Web checkout** (Playwright): 300+ test case untuk form checkout Classic, multi-step, dan one-step.",
+        "**Mengantar Web App** (Playwright): 190+ test case untuk harga ongkir flat dan referral yang dibagi ke beberapa referrer.",
+        "**Formulir Mobile** (Maestro Studio): 50+ test case untuk login, dashboard, dan halaman form."
+      ],
+      "notes": [
+        "**Pendekatan:** Page Object Model, fixture yang bisa dipakai ulang, konfigurasi per environment, test data yang dibuat setiap run, dan test yang diberi tag berdasarkan jenis (smoke, regression) dan fitur.",
+        "**Delivery:** dijalankan di GitHub Actions, dengan laporan Allure dan ringkasan Slack setiap kali run.",
+        "**Tools:** Playwright, Maestro Studio, TypeScript, GitHub Actions, Allure, Slack."
+      ]
+    },
+    {
+      "meta": "Mengantar · Playwright · jalan di setiap deploy",
+      "slack": {
+        "note": "dikirim ke Slack setiap kali run",
+        "alt": "Ilustrasi ringkasan run yang dikirim suite ke Slack: environment, durasi, jumlah passed, failed, dan skipped, success rate, serta link ke laporan Allure dan workflow run."
+      },
+      "intro": "Suite dengan perbedaan sebelum dan sesudah yang paling jelas. Suite ini menggantikan regression manual di Postman dan sekarang jalan di setiap deploy.",
+      "impact": {
+        "title": "Yang berubah",
+        "metrics": [
+          { "was": "~2 hari", "value": "~20 menit", "label": "Satu run regression penuh", "detail": "Dulu sekitar 2 hari kerja manual di Postman. Sekarang otomatis di setiap deploy." },
+          { "label": "Skenario yang diotomatisasi", "detail": "Dari regression Public API." },
+          { "label": "Defect ditemukan", "detail": "Selama membangun suite. Semuanya sudah dilaporkan dan diperbaiki." }
+        ],
+        "note": "Defect tersebut mencakup isu keamanan dan kebocoran data, endpoint yang menggantung sampai dua menit, request yang diam-diam memakai default yang salah, dan bug yang sudah diperbaiki tapi muncul lagi, yang berhasil ditangkap suite ini."
+      },
+      "notes": [
+        "**Pelaporan:** setiap run mengirim ringkasan seperti di atas (ilustrasi) ke channel Slack tim, lengkap dengan link ke laporan Allure dan workflow run."
+      ]
+    }
+  ],
+  "caseStudy": {
+    "title": "Menstandarkan QA di 6 Squad",
+    "problem": "Tim QA kami (sekitar 14 engineer di 6 squad) belum punya standar bersama. Setiap QA memakai tools, format test case, dan alur kerjanya sendiri. Peran QA di setiap squad juga nyaris tidak terlihat: pekerjaan kami dianggap “cuma testing,” padahal QA berkontribusi dari requirement sampai rilis.",
+    "goal": "Memberi semua squad satu cara kerja yang sama, dan membuat kontribusi QA terlihat dan terukur, tidak hanya di eksekusi test.",
+    "actions": [
+      "Menulis QA Guide Book: prinsip dan mindset QA, peran QA di setiap fase SDLC, serta standar bersama untuk pembuatan task, test case, bug report, penanganan hotfix, dan persiapan rilis.",
+      "Merancang framework metrik: Feedback Adoption Rate, Early Feedback Ratio, Test Execution dan Pass Rate, Feedback Fix Rate, serta Defect Detection/Escape Percentage, masing-masing dengan rumus dan ambang batas yang jelas.",
+      "Me-review setiap standar dan metrik bersama tim QA sebelum diterapkan, agar setiap squad sepakat dengan pendekatannya sebelum mengadopsinya.",
+      "Memperkenalkan audit QA per kuartal yang melaporkan metrik-metrik ini per squad."
+    ],
+    "results": [
+      "**Shift-left yang benar-benar jalan:** QA sekarang terlibat sejak pre-grooming dan design review, bukan hanya setelah development.",
+      "**Berguna di luar QA:** para engineer memakai rekap Fix Rate per sprint untuk melengkapi laporan sprint mereka sendiri.",
+      "**Dipercaya manajemen:** laporan QA per kuartal dipakai untuk menilai KPI QA dan menjadi bukti untuk bonus kinerja per kuartal."
+    ],
+    "next": "Mendukung setiap penjelasan penurunan metrik dengan data, menambahkan pemilik dan target di setiap action item, menetapkan kriteria go/no-go rilis yang eksplisit dan level severity hotfix, serta terus menyempurnakan ambang batas metrik berdasarkan pemakaian nyata.",
+    "metricsNote": "Rata-rata tim. Q4 2025 adalah audit pertama."
+  },
+  "skillsCase": {
+    "title": "Mengubah Standar QA Menjadi AI Agent Skill",
+    "meta": "Mengantar · plugin Claude Code · dipakai semua squad dan role",
+    "link": "standar di atas, dibuat bisa dijalankan",
+    "teaser": "berikutnya: standar itu, dijadikan AI agent skill",
+    "problem": "Standar QA memberi semua squad satu format, tapi menjalankannya tetap lambat dan manual. Menulis test case sebuah task dari PRD, menjalankannya, mengambil evidence, membuat tiket feedback, dan menyiapkan rilis bisa makan waktu beberapa hari. Formatnya juga sebagian besar hanya ada di kepala QA, jadi role lain harus menunggu QA, bahkan untuk mengecek pekerjaan mereka sendiri.",
+    "goal": "Memasukkan standar itu ke dalam tools yang bisa dijalankan siapa pun di tim, supaya semua squad mendapat format yang sama dan testing tidak lagi menunggu QA.",
+    "actions": [
+      "Membangun empat skill Claude Code dan merilisnya sebagai satu plugin di skill marketplace internal perusahaan.",
+      "**Create test case:** menyiapkan testing report setiap cycle dan menulis test case dari PRD, tiket Jira, dan final design Figma, lalu mengeceknya terhadap source code.",
+      "**Execute test case:** menjalankan test case di web (Playwright), Android (adb dan Maestro), WordPress, dan Public API, lalu menulis status, actual result, dan gambar evidence kembali ke report.",
+      "**Create feedback ticket:** mengubah case yang gagal menjadi tiket feedback Jira lengkap dengan evidence, mencatatnya di report, dan menangani retest.",
+      "**Release prep:** membuat release story, checklist, serta sanity dan smoke test untuk setiap rilis.",
+      "Menanamkan aturan role ke dalam skill: siapa pun bisa membuat dan menjalankan test case, sementara tiket feedback, retest, dan release prep tetap dipegang QA."
+    ],
+    "impact": {
+      "title": "Yang berubah",
+      "metrics": [
+        { "was": "beberapa hari", "value": "beberapa jam", "label": "Test case untuk satu task", "detail": "Menulis dan menjalankannya, dari PRD sampai evidence di report." },
+        { "value": "Semua", "label": "Squad dan role", "detail": "QA maupun non-QA sama-sama membuat dan menjalankan test case." }
+      ],
+      "note": "Waktu yang dihemat adalah estimasi dari pemakaian sehari-hari."
+    },
+    "results": [
+      "**Testing di luar QA:** product manager, designer, dan engineer membuat dan menjalankan test case sendiri, dengan format yang sama seperti QA.",
+      "**Satu format secara default:** test case, evidence, dan tiket terlihat sama di setiap squad, karena skill yang menuliskannya.",
+      "**Dibentuk oleh penggunanya:** tim design meminta test case mengikuti final design Figma mereka, dan permintaan itu menjadi bagian dari skill create test case."
+    ],
+    "flow": {
+      "title": "Bagaimana skill-skill ini saling terhubung",
+      "steps": [
+        { "title": "PRD, tiket Jira, desain Figma", "text": "Sumber dari task." },
+        { "text": "Test case ditulis ke testing report cycle tersebut.", "who": "siapa saja" },
+        { "text": "Status, actual result, dan evidence ditulis kembali.", "who": "siapa saja" },
+        { "text": "Hanya saat case gagal, dengan evidence terlampir. Termasuk retest." },
+        { "text": "Release story, checklist, sanity dan smoke test." }
+      ]
+    },
+    "evidence": {
+      "title": "Gambar evidence, seperti yang dibuat skill",
+      "name": "Total order di aplikasi sama dengan di web",
+      "meta": "dev · emulator Android dan dashboard web · akun test",
+      "panels": [
+        { "caption": "1. Aplikasi, checkout", "rows": [["Subtotal", "Rp120.000"], ["Ongkir", "Rp18.000"], ["Total", "Rp141.000", 1]] },
+        { "caption": "2. Web, detail order", "rows": [["Subtotal", "Rp120.000"], ["Ongkir", "Rp18.000"], ["Total", "Rp138.000", 2]] }
+      ],
+      "expected": "Total di aplikasi sama dengan di web: Rp138.000.",
+      "actual": "① Aplikasi Rp141.000, ② web Rp138.000. Aplikasi menambahkan biaya Rp3.000 yang tidak ada di web. Tiket feedback sudah dibuat.",
+      "note": "digambar ulang dengan data dummy"
+    },
+    "next": "Mengukur waktu yang dihemat dari run nyata, bukan estimasi, dan memindahkan skill regression Public API dan reproduksi isu ke dalam plugin begitu test data-nya tersimpan di repository bersama."
+  },
+  "assessments": {
+    "title": "Assessment Rekrutmen",
+    "meta": "Studi kasus yang dikerjakan selama proses rekrutmen",
+    "points": [
+      "**Website E-commerce (2023):** test plan, automated test untuk login, keranjang belanja, dan sorting, bug report, test report, serta rekomendasi langkah berikutnya untuk rilis production. [Repo automation di GitHub](https://github.com/despisatria/sample-ecommerce-automation-test)",
+      "**Mini Wallet API (2021):** test scenario dan test plan detail yang disusun dari dokumentasi API.",
+      "**Aplikasi Mobile Sampingan (2021):** test case untuk onboarding, registrasi, login, dan alur melamar di job board, serta pendekatan pelaporan bug di web, Android, dan backend."
+    ]
+  },
+  "archive": {
+    "title": "Arsip (2019 - 2023)",
+    "text": "Contoh proyek (test scenario, issue report, dan automation script) dari Agree Mart, Agree Ecosystem, Agree Field Assistant, HCIS, Flona, My First Step BJB, Daikin, Finansialku, dan Dicicilaja, plus dokumen lengkap assessment rekrutmen di atas."
+  },
+  "skills": {
+    "knowledge": [
+      { "title": "Testing", "items": ["Manual dan Automation Testing", "API Testing", "Smoke, Sanity, dan Regression Testing", "Test Scenario", "Performance Testing", "SIT dan UAT"] },
+      { "title": "Proses", "items": ["Test Strategy & Planning", "Release Readiness", "Bug Tracking dan Reporting", "Software Testing Life Cycle", "Agile Development", "Scrum Development"] },
+      { "title": "Kepemimpinan & kualitas", "items": ["Team Leadership & Mentoring", "QA Metrics & Reporting", "User Experience"] }
+    ],
+    "tools": [
+      { "title": "Testing berbantuan AI" },
+      { "title": "Test automation" },
+      { "title": "API & performance" },
+      { "title": "CI & reporting" },
+      { "title": "Bahasa pemrograman" },
+      { "title": "Kerja & data" }
+    ],
+    "dailyNote": "= yang saya pakai setiap hari"
+  },
+  "otherExperience": [
+    {
+      "about": "Ceria Belajar adalah website game edukasi gratis tanpa iklan untuk anak PAUD dan TK di Indonesia, dengan 8+ kategori belajar (huruf, angka, warna, membaca, dan lainnya), audio dan musik, profil untuk beberapa anak, dan sistem progres berbasis medali, yang bisa diakses di ponsel, tablet, dan komputer. Dirancang, dibangun, dan terus diperbarui dengan bantuan AI, lalu di-deploy di Cloudflare Pages. [Lihat di portofolio](portfolio#ceria-belajar)",
+      "points": [
+        "Membangun dan merawat test suite end-to-end publik untuk aplikasi ini (Playwright, TypeScript, Page Object Model) dengan 72 test run di desktop dan mobile, CI di GitHub Actions, dan laporan Allure live. [ceria-belajar-automation](https://github.com/despisatria/ceria-belajar-automation)",
+        "Menemukan 3 bug di sistem reward medali dan bintang serta beberapa celah aksesibilitas lewat suite ini; semuanya sudah diperbaiki di aplikasi dan kini dijaga oleh regression test."
+      ]
+    },
+    {
+      "about": "Eduwork adalah platform e-learning yang membantu peserta mendapatkan pekerjaan lewat mentoring dari praktisi industri yang berpengalaman.",
+      "points": [
+        "Membimbing dan melatih 11 peserta hingga menjadi profesional Software Quality Assurance yang kompeten.",
+        "Memberikan pelatihan menyeluruh lewat materi terstruktur dan praktik langsung untuk manual testing, automated testing, API testing, dan performance testing.",
+        "Memberikan arahan dan feedback untuk meningkatkan kemampuan teknis dan kepercayaan diri peserta dalam menerapkan metodologi QA di dunia kerja."
+      ]
+    },
+    {
+      "org": "Proyek QA freelance dan paruh waktu",
+      "about": "Proyek QA freelance dan paruh waktu, dengan tanggung jawab utama:",
+      "points": [
+        "Melakukan manual testing untuk platform mobile (Android/iOS) dan web untuk memastikan fungsionalitas, kegunaan, dan performa secara keseluruhan.",
+        "Membuat, memperbarui, dan merawat test scenario untuk mengevaluasi fitur dan alur aplikasi secara sistematis.",
+        "Mengidentifikasi, mendokumentasikan, dan melacak bug/error agar penyelesaian isu lebih efisien.",
+        "Melakukan API testing untuk memvalidasi integrasi sistem dan konsistensi data."
+      ],
+      "projects": [
+        { "text": "*Proyek dari* ***XERV***. Miliki Rumah adalah platform Indonesia yang membantu calon pembeli rumah bersiap dan lolos pengajuan KPR, dengan cek kesiapan, profil kredit dan kemampuan bayar, serta daftar properti beserta estimasi cicilan bulanan." },
+        { "text": "*Proyek dari* ***XERV***. Hasna Snack Project adalah sistem yang menghitung insentif karyawan dan potongan gaji prorata berdasarkan kehadiran dan jam kerja, untuk karyawan harian maupun bulanan." },
+        { "text": "*Proyek dari* ***Multipilar Balantika***. Lelang Koki adalah platform lelang online untuk ikan mas koki ranchu yang menghubungkan penjual dengan penawar secara mulus." },
+        { "text": "*Proyek dari* ***XERV***. Bro App adalah layanan dompet digital privat yang hanya bisa dipakai oleh karyawan perusahaan tertentu." },
+        { "text": "*Proyek dari* ***Imeco Inter Sarana***. HCIS (Human Capital Information System) adalah aplikasi terintegrasi untuk mendukung penyelarasan dan implementasi strategi Divisi Human Capital di sebuah organisasi atau perusahaan." },
+        { "text": "*Proyek dari* ***Communic8 Agency***. Flona adalah platform e-commerce untuk tanaman hias." },
+        { "text": "*Proyek dari* ***Arcom***. My First Step BJB adalah aplikasi yang membantu karyawan baru beradaptasi dengan lingkungan dan budaya kerja selama masa probation." },
+        { "text": "*Proyek dari* ***Communic8 Agency***. Daikin EStore adalah aplikasi yang memberi kemudahan akses bagi dealer dan mitra servis Daikin." }
+      ]
+    }
+  ],
+  "education": [
+    { "degree": "Pendidikan Ilmu Komputer (S.Pd.)", "detail": "IPK: 3,66/4,00" }
+  ],
+  "availability": "Menerima proyek QA freelance dan paruh waktu",
+  "location": "Bandung, Jawa Barat, Indonesia",
+  "contactTitle": "“Kualitas adalah tanggung jawab semua orang.”",
+  "contactCircle": "semua orang",
+  "testimonialGroups": [
+    { "label": "dari QA Engineer" },
+    { "label": "dari Developer/Engineer" },
+    { "label": "dari Designer" },
+    { "label": "dari Product/Project Manager" },
+    { "label": "dari Tim Non-Tech" }
+  ],
+  "experienceNote": "Pengalaman 7+ tahun di software QA di bidang logistik, e-commerce, fintech, dan agritech, dari manual tester hingga memimpin QA lintas squad di Mengantar. Pengalaman yang sama juga ada di [CV saya dalam format PDF](https://drive.google.com/uc?export=download&id=1x5IjS5VYK3cgNaJh23TKadtP98V1HhaS) (bahasa Inggris).",
+  "portfolioNote": "Cara saya bekerja, ditunjukkan lewat dua studi kasus QA, test automation terbaru, dan sampel testing dari proyek-proyek sebelumnya. Kode perusahaan tetap privat, jadi pekerjaan di perusahaan ditampilkan lewat hasil dan sampel yang sudah disensor. Dokumen lama ada di [PDF portofolio di Google Drive](https://drive.google.com/file/d/1DZ8hUoDxk39mnony1qar-9XTPzeLlc9P/view?usp=sharing).",
+  "testimonialsNote": "Rekomendasi dari QA engineer, developer, designer, product dan project manager, serta rekan di luar tim tech yang pernah bekerja dengan saya, ditulis di profil LinkedIn saya. Setiap rekomendasi ditampilkan dalam bahasa aslinya. [Baca versi aslinya di LinkedIn](https://www.linkedin.com/in/despisatria/details/recommendations/).",
+  "contactNote": "Butuh testing, test automation, atau proses QA yang lebih rapi? Saya menerima proyek freelance dan paruh waktu di luar pekerjaan purnawaktu saya.",
+  "howIWork": {
+    "title": "Cara saya bekerja",
+    "intro": "Alur dari QA guide book yang saya tulis untuk squad kami. QA terlibat di setiap fase, dari requirement pertama sampai rilis di production.",
+    "note": "QA mulai di sini, sebelum ada kode",
+    "steps": [
+      { "title": "Requirement & desain", "text": "Ikut context gathering, design review, dan grooming. Menandai case yang terlewat di desain atau PRD, dependensi, dan dampaknya ke fitur yang sudah ada.", "output": "Feedback untuk PRD dan desain" },
+      { "title": "Sprint planning", "text": "Mengestimasi effort testing, meminta story yang terlalu besar dipecah, dan memastikan estimasi menyisakan waktu untuk memperbaiki feedback QA.", "output": "Estimasi QA per story" },
+      { "title": "Selama sprint", "text": "Subtask QA di setiap story, test case dalam template bersama, eksekusi berdasarkan acceptance criteria, dan bug dicatat sebagai tiket feedback.", "output": "Test case, evidence, tiket feedback", "skill": "dengan AI skill: create & execute test case, feedback ticket" },
+      { "title": "Sprint review", "text": "Mempresentasikan test summary dan mendemokan setiap story dari test case-nya: happy path dulu, lalu edge case.", "output": "Test summary dan demo story" },
+      { "title": "Persiapan rilis", "text": "Sanity dan regression terarah di staging, release test report, lampu hijau ke PM dan Tech Lead, lalu sanity dan smoke test di production.", "output": "Release test report dan lampu hijau", "skill": "dengan skill release prep" }
+    ],
+    "branch": {
+      "note": "kapan pun production bermasalah",
+      "title": "Penanganan hotfix",
+      "text": "Saat isu masuk lewat Customer Support: pastikan itu memang bug, beri pengguna workaround, tes perbaikannya di staging dengan sanity dan smoke test, lalu cek lagi di production."
+    }
+  },
+  "whatIDo": [
+    { "title": "Standar dan metrik QA", "text": "Guide book, template bersama, dan framework metrik yang dipakai lintas squad.", "proof": { "label": "lihat studi kasusnya" } },
+    { "title": "Test automation", "text": "Playwright untuk web dan API, Maestro untuk mobile, dijalankan di GitHub Actions dengan laporan Allure dan ringkasan Slack setiap kali run.", "proof": { "label": "lihat suite-nya" } },
+    { "title": "Manual dan exploratory testing", "text": "Web, mobile, dan API, plus performance testing dengan JMeter.", "proof": { "label": "lihat sampel testing sebelumnya" } },
+    { "title": "Isu pelanggan dan integrasi", "text": "Mereproduksi dan melakukan triage isu yang dieskalasi, serta membantu partner berintegrasi lewat Public API dan plugin WooCommerce.", "proof": { "label": "baca kata Customer Support" } },
+    { "title": "Mentoring", "text": "1-on-1, knowledge sharing, dan pendampingan langsung untuk QA engineer.", "proof": { "label": "baca kata tim saya" } },
+    { "title": "Testing berbantuan AI", "text": "Skill Claude Code yang memungkinkan setiap role menulis dan menjalankan test case sesuai standar QA, plus test design dan automation berbantuan AI.", "proof": { "label": "lihat studi kasus AI skill" } }
+  ],
+  "proofQuotes": [
+    { "label": "soal isu pelanggan, dari Customer Support" },
+    { "label": "soal testing berbantuan AI, dari tim saya" }
+  ],
+  "earlierWork": {
+    "title": "Karya sebelumnya (2019 - 2023)",
+    "note": "Detail pribadi dan perusahaan di sampel sudah disensor.",
+    "projects": [
+      {
+        "about": "Marketplace B2C bahan makanan segar di mobile dan web yang menghubungkan penjual dan pembeli untuk kebutuhan sehari-hari.",
+        "platform": "Aplikasi mobile (Android & iOS)",
+        "task": "Me-review requirement dan desain UI serta memberi feedback sebelum development, menulis test scenario di Coda, menjalankan UI functional testing dan API testing (Postman), melaporkan isu di Jira, serta membangun dan merawat automation script di Katalon Studio.",
+        "samples": [{ "label": "Contoh test scenario" }, { "label": "Contoh issue report" }, { "label": "Contoh automation script" }]
+      },
+      {
+        "about": "Aplikasi bagi mitra pertanian, peternakan, dan perikanan untuk menemukan perusahaan yang cocok dengan komoditas mereka, bermitra dengan Agree, dan melaporkan aktivitas mereka ke offtaker.",
+        "platform": "Aplikasi mobile (Android)",
+        "task": "Me-review requirement dan desain UI serta memberi feedback sebelum development, menulis test scenario di Google Sheets, menjalankan UI functional testing dan API testing (Postman), serta melaporkan isu di Jira.",
+        "samples": [{ "label": "Contoh test scenario" }, { "label": "Contoh issue report" }]
+      },
+      {
+        "about": "Aplikasi bagi petugas lapangan untuk memvalidasi calon mitra dan melakukan survei lahan.",
+        "platform": "Aplikasi mobile (Android)",
+        "task": "Me-review requirement dan desain UI serta memberi feedback sebelum development, menulis test scenario di Google Sheets, menjalankan UI functional testing dan API testing (Postman), melaporkan isu di Jira, serta membangun dan merawat automation script di Katalon Studio.",
+        "samples": [{ "label": "Contoh test scenario" }, { "label": "Contoh issue report" }, { "label": "Contoh automation script" }]
+      },
+      {
+        "about": "Aplikasi yang membantu karyawan baru Bank BJB beradaptasi serta mengenal lingkungan dan budaya kerja selama masa probation.",
+        "platform": "Web dan aplikasi mobile (Android & iOS)",
+        "task": "Menganalisis requirement dari desain UI, menulis test scenario di Coda, menjalankan UI functional testing dan API testing (Postman), serta melaporkan isu di Coda.",
+        "samples": [{ "label": "Contoh test scenario" }, { "label": "Contoh issue report" }]
+      },
+      {
+        "about": "Aplikasi keuangan pribadi untuk mengelola uang, menyusun rencana keuangan, dan mencapai tujuan keuangan.",
+        "platform": "Web dan aplikasi mobile (Android & iOS)",
+        "task": "Menjalankan siklus testing penuh: me-review requirement dan desain UI serta memberi feedback sebelum development, menulis test scenario di Google Sheets, menjalankan UI functional testing dan API testing (Postman), melaporkan isu di Coda, serta membangun dan merawat automation script di Katalon Studio.",
+        "samples": [{ "label": "Contoh test scenario" }, { "label": "Contoh issue report" }, { "label": "Contoh automation script" }]
+      },
+      {
+        "about": "Aplikasi yang memudahkan dealer dan mitra servis Daikin mendapatkan aksesori dan material AC berkualitas tinggi.",
+        "platform": "Web dan aplikasi mobile (Android & iOS)",
+        "task": "Menganalisis requirement dari desain UI, menulis test scenario di Coda, menjalankan UI functional testing dan API testing (Postman), serta melaporkan isu di Coda.",
+        "samples": [{ "label": "Contoh test scenario" }, { "label": "Contoh issue report" }]
+      },
+      {
+        "about": "Aplikasi pembiayaan serbaguna dengan produk pembiayaan dari mitra tepercaya di seluruh Indonesia.",
+        "platform": "Web dan aplikasi mobile (Android)",
+        "task": "Menganalisis requirement dari desain UI, menulis test scenario di Google Sheets, dan melaporkan isu di Coda.",
+        "samples": []
+      }
+    ]
+  }
+}
