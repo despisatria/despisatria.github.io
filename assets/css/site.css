@@ -36,8 +36,10 @@ html { scroll-padding-top: 72px; }
   ::view-transition-old(root), ::view-transition-new(root) { animation-duration: 220ms; }
 }
 .bar { view-transition-name: site-bar; }
+/* viewport-fit=cover lets the phone tab bar reach the bottom edge; these keep content clear of a landscape notch. */
 body {
   margin: 0;
+  padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right);
   color: var(--ink);
   font: 400 16px/1.65 var(--body);
   background-color: var(--board);
@@ -98,7 +100,17 @@ a, button, summary { cursor: pointer; }
 .bar-menu summary { list-style: none; display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border: 1.5px solid var(--line); border-radius: 6px; font-weight: 600; }
 .bar-menu summary::-webkit-details-marker { display: none; }
 .bar-menu[open] summary { border-color: var(--ink); }
-.menu-print { display: none; }
+.bar-menu nav .menu-print { display: none; }
+.tabbar { display: none; }
+/* Language switch: two plain labels in one outlined box, the current one underlined in pen like the page links. */
+.lang-switch { display: flex; flex: none; border: 1.5px solid var(--line); border-radius: 6px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; min-width: 42px; min-height: 41px; padding: 0 8px; color: var(--muted); font-weight: 600; font-size: 14px; letter-spacing: 0.04em; text-decoration: none; }
+.lang-switch a + a { border-left: 1.5px solid var(--line); }
+.lang-switch a:hover { color: var(--ink); }
+.lang-switch a[aria-current] { color: var(--ink); text-decoration: underline; text-decoration-color: var(--pen); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+.bar-print { white-space: nowrap; }
+/* The page links, the language switch, and Download CV need about 1130px in one row; below that the links fold into the menu. */
+@media (max-width: 1180px) { .bar-nav { display: none; } .bar-menu { display: block; } }
 .bar-menu nav { position: absolute; right: 0; top: calc(100% + 8px); display: grid; min-width: 220px; padding: 8px; background: var(--paper); border: 1px solid var(--line); border-radius: 6px; box-shadow: 0 8px 24px rgb(0 0 0 / 12%); }
 
 /* Board and frames */
@@ -604,6 +616,7 @@ html:has(.group-tabs) { scroll-padding-top: calc(var(--bar-h, 65px) + var(--tabs
   .job-period { margin: 0; }
 }
 @media (max-width: 640px) {
+  .lang-switch a { min-width: 38px; padding: 0 6px; font-size: 13px; }
   body { font-size: 15px; }
   .flow { grid-template-columns: 1fr; }
   /* Steps stack, so a sideways arrow would leave the screen; the red top edge of steps 01 and 02 carries the mark. */
@@ -624,7 +637,6 @@ html:has(.group-tabs) { scroll-padding-top: calc(var(--bar-h, 65px) + var(--tabs
   .bar-id strong, .bar-role { white-space: normal; }
   .bar-role { font-size: 12px; }
   .bar-print { display: none; }
-  .menu-print { display: inline-flex; margin-top: 8px; justify-content: center; }
   .board { padding-top: 24px; }
   .hero { grid-template-columns: 1fr; }
   .hero-side { order: -1; }
@@ -645,6 +657,29 @@ html:has(.group-tabs) { scroll-padding-top: calc(var(--bar-h, 65px) + var(--tabs
   .foot-meta { order: 3; width: 100%; padding-bottom: 8px; }
   .sticky:nth-child(n), .pinned:nth-child(n), .job:nth-child(n) .job-side, .case-next { transform: none; }
 }
+@media (max-width: 860px) {
+  /* Phones and small tablets: the pages move to a tab bar at the bottom, so the top bar keeps the name, the language switch,
+     and (above 640px) Download CV. */
+  .bar-menu { display: none; }
+  .lang-bar { margin-left: auto; }
+  .tabbar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 30;
+    display: grid; grid-template-columns: repeat(5, minmax(0, 1fr));
+    padding: 4px 2px calc(4px + env(safe-area-inset-bottom));
+    background: var(--paper); border-top: 1px solid var(--line); box-shadow: 0 -4px 16px rgb(0 0 0 / 6%);
+    view-transition-name: site-tabs;
+  }
+  .tabbar a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; min-height: 54px; padding: 0 2px; color: var(--muted); text-decoration: none; font-size: 11px; font-weight: 600; line-height: 1.2; text-align: center; overflow-wrap: anywhere; }
+  .tabbar svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+  .tabbar a[aria-current="page"] { color: var(--ink); }
+  .tabbar a[aria-current="page"] span { text-decoration: underline; text-decoration-color: var(--pen); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+  .tabbar a[aria-current="page"] svg { stroke-width: 2; }
+  /* The footer runs on under the tab bar, so its last row is never hidden behind it. */
+  .foot { padding-bottom: calc(74px + env(safe-area-inset-bottom)); }
+  .foot-nav { display: none; }
+}
+/* The narrowest phones: smaller tab labels so each stays on one line. */
+@media (max-width: 359px) { .tabbar a { padding: 0; font-size: 10px; letter-spacing: -0.01em; } }
 /* Below 360px the role line would stack the sticky bar four lines high; the name alone identifies the page. */
 @media (max-width: 359px) {
   .bar-role { display: none; }
@@ -678,7 +713,7 @@ html:has(.group-tabs) { scroll-padding-top: calc(var(--bar-h, 65px) + var(--tabs
 @media print {
   @page { margin: 14mm; }
   body { background: #fff; font-size: 10.5pt; line-height: 1.5; }
-  .bar, .skip, .hero-actions, .note, .connector, #case-study, #qa-skills, #work, #earlier, .viewer, #recommendations, #contact, .foot, p.frame-label, details.clients > summary { display: none !important; }
+  .bar, .tabbar, .skip, .hero-actions, .note, .connector, #case-study, #qa-skills, #work, #earlier, .viewer, #recommendations, #contact, .foot, p.frame-label, details.clients > summary { display: none !important; }
   .print-only { display: block; }
   .page-title, .page-lede { display: none; }
   .print-header { margin-bottom: 14px; }
